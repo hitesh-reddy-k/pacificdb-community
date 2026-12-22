@@ -12,7 +12,7 @@ For developers exploring AI and RAG applications or general-purpose data
 workloads. Run locally, query JSON documents, and evaluate the supported
 standalone vector search options.
 
-**v1.2 Release · Version 1.2.0**
+**v1.2 Release ·Version 1.2.0
 
 [Releases](https://github.com/hitesh-reddy-k/pacificdb-community/releases) · [Installation](INSTALLATION.md) · [SDK guide](SDK_GUIDE.md) · [Documentation](docs/README.md) · [v1.2 changes](RELEASE_NOTES_v1.2.md)
 
